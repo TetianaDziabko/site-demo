@@ -12,7 +12,7 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 16px 32px;
-  background: #fc2a2a;
+  background: #ae8c8c;
   border-bottom: 4px solid #1b1b2f;
 }
 
@@ -62,7 +62,7 @@ body {
   .mobile-menu {
     display: none;
     flex-direction: column;
-    gap: 4px;
+    gap: 12px;
   }
 
   .cards { flex-direction: column; }
